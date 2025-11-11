@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Your Name</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: arial;
+        }
+        :root {
+            --primary: #3f4353;
+            --secondary: #0d0d0e;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+        }
+
+        body {
+            background-color: #f5f7ff;
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .containerabout {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /*.main-section */
+        .main-section {
+            padding: 80px 0;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .main-section h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            color: var(--secondary);
+        }
+        .main-section p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--gray);
+        }
+       
+    </style>
+</head>
+<body>
+    <!-- Header -->
+   <nav class="navbar">
+      <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+        <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="skils.html">Skills</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="educat-Bg.html">EducationalBg</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- main-section Section -->
+    <section class="main-section">
+        <div class="containerabout">
+            <h1>About Me</h1>
+            <p>A short introduction to who I am and what I do</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section container">
+        <div class="about-image">
+            <img src="pp.jpg">
+        </div>
+        <div class="about-content">
+            <h2>Hello, I'm Rediet</h2>
+            <p>My background has always been driven by curiosity and a passion for understanding how things work.</p>
+            <p>I'm currently enjoying exploring computer science and developing my technical skills.</p>
+            <p>I'm excited to pursue more opportunities that relate to technology and innovation.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025  Redda Page.. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
